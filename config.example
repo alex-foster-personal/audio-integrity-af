@@ -1,0 +1,33 @@
+# Example settings for audio-integrity-af. Every line is optional.
+# Copy to ~/.config/audio-integrity-af/config, or pass with --config FILE.
+# Format: key=value, one per line. No quotes. A leading ~/ means your home folder.
+
+# Seconds of unified log to count dropouts over.
+window_s=60
+
+# Dropped IO cycles per minute.
+dropout_warn=10
+dropout_alert=60
+
+# Alert if coreaudiod has been running for fewer than this many seconds.
+restart_alert_s=600
+
+# Output contexts held by coreaudiod.
+context_warn=20
+context_alert=50
+
+# 1-minute load average divided by logical core count (whole number).
+load_warn=4
+
+# Input device to test with ffmpeg, by name. Leave commented out to skip the capture check.
+# capture_device=Example Loopback Device
+
+# Sound played to the default output.
+sound_file=/System/Library/Sounds/Pop.aiff
+
+# One line per run is appended here.
+log_file=~/.audio-integrity-af.log
+
+# Optional program run before any sound. Exit 0: the sound may play. Anything else, including
+# a missing or non-executable file: stay silent and report playback as not sampled.
+# silence_check=~/bin/example-silence-check
