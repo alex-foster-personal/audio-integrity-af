@@ -4,6 +4,8 @@ A command-line health check for macOS audio that tells you whether CoreAudio is 
 
 Started Fri 11 Sep 2026 as a private tool. This public copy was cleaned up and published, with a fresh history, on Wed 23 Dec 2026.
 
+![On made-up readings, a healthy Mac passes the audio check, a Mac dropping sound raises an alert, and a one-minute watch catches a fault that started halfway through.](docs/demo.svg)
+
 ## Requirements
 
 - macOS. It uses the system `bash`, `log`, `pmset`, `afplay`, `pgrep`, `ps` and `sysctl`.
